@@ -1,18 +1,14 @@
 class Solution:
     def twoSum(self, nums: List[int], target: int) -> List[int]:
-       #for i in range(0,len(nums)):
-        #for j in range(i+1,len(nums)):
-            #if nums[i] + nums[j] == target:
-                #return[i,j] 
-        seen = {}
 
-        #i = 0
-        #nums[i] = 2 #as of exampe 1
-
+#brute force O(n^2) n O(1)
         for i in range(len(nums)):
-            need = target - nums[i] 
+            for j in range(i+1,len(nums)):
+                complement = target - nums[i]
 
-            if need in seen:
-                return[seen[need] ,i]
+                if complement == nums[j]:
+                    return [i,j]
 
-            seen[nums[i]] = i     
+#hash map O(n)
+
+        
