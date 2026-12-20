@@ -3,7 +3,7 @@ class Solution:
         
         if len(s) != len(t):
             return False
-            
+
         frequency = {}
 
         for char in s:
@@ -18,7 +18,7 @@ class Solution:
             if frequency[char] == 0:
                 return False
             
-            frequency[char] -= 1
+            frequency[char] -= 1 #if a character has a frequency of 2 n v use it once, the remaining frequecny becomes 1.
 
         return True
             
